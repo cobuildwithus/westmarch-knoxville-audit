@@ -1,0 +1,12 @@
+{
+  "slug": "knoxville-audit",
+  "nodeId": "knoxville-audit",
+  "title": "Knoxville spending audit",
+  "shortLabel": "Knoxville audit",
+  "question": "Where does Knoxville's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-knoxville-audit",
+  "benchmarkToolsSha": null
+}
